@@ -16,7 +16,7 @@ SECRET_KEY = 'mock-system-secret-key-for-development-only'
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['localhost', '127.0.0.1', '0.0.0.0']
+ALLOWED_HOSTS = ['localhost', '127.0.0.1', '0.0.0.0', '103.164.54.159']
 
 # Application definition
 INSTALLED_APPS = [
