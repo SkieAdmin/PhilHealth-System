@@ -1,0 +1,55 @@
+[
+  {
+    "model": "mock_pka.mockhealthcareinstitution",
+    "pk": 1,
+    "fields": {
+      "accreditation_no": "123456789",
+      "pmcc_no": "100001",
+      "facility_name": "MOCK CITY HEALTH CENTER",
+      "address": "123 Main Street, Mock City, Metro Manila",
+      "pka_username": "MOCK_HCI_USER",
+      "pka_password": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+      "cipher_key": "PHILHEALTHMOCK2024CIPHERKEY32BY",
+      "software_cert_id": "SWCERT-MOCK-001",
+      "is_active": true
+    }
+  },
+  {
+    "model": "mock_pka.mockmember",
+    "pk": 1,
+    "fields": {
+      "pin": "012345678903",
+      "member_type": "MM",
+      "principal_pin": null,
+      "relationship": null,
+      "last_name": "DELA CRUZ",
+      "first_name": "JUAN",
+      "middle_name": "SANTOS",
+      "suffix": "",
+      "birth_date": "1985-05-15",
+      "gender": "M",
+      "membership_status": "A",
+      "effectivity_date": "2024-01-01",
+      "address": "123 Sample St., Barangay Test, Mock City"
+    }
+  },
+  {
+    "model": "mock_pka.mockmember",
+    "pk": 2,
+    "fields": {
+      "pin": "112345678906",
+      "member_type": "MM",
+      "principal_pin": null,
+      "relationship": null,
+      "last_name": "REYES",
+      "first_name": "MARIA",
+      "middle_name": "GARCIA",
+      "suffix": "",
+      "birth_date": "1990-08-22",
+      "gender": "F",
+      "membership_status": "A",
+      "effectivity_date": "2024-01-01",
+      "address": "456 Example Ave., Mock Town"
+    }
+  }
+]
